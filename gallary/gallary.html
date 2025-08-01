@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Trailors showcase | Gallery</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="gallery.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation Bar (Consistent with landing page) -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">MovieShowcase</a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#picks">Top Picks</a></li>
+                <li><a href="../index.html#team">Team</a></li>
+                <li><a href="#" class="active">Gallery</a></li>
+                <li><a href="../about/about.html">About</a></li>
+                <li><a href="../contact/contact.html">Contact</a></li>
+            </ul>
+            <button class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Gallery Header -->
+    <header class="gallery-header" title="This buttons in non-functional due to adult contents">
+        <div class="container">
+            <h1>Movie Poster Gallery</h1>
+            <p>Explore our collection of stunning movie posters</p>
+            <div class="filter-options">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="action">Action</button>
+                <button class="filter-btn" data-filter="drama">Drama</button>
+                <button class="filter-btn" data-filter="scifi">Sci-Fi</button>
+                <button class="filter-btn" data-filter="comedy">Comedy</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Bar -->
+    <div class="search-container">
+        <input type="text" id="movie-search" placeholder="Search family-friendly movies..." class="search-input">
+        <button id="search-btn" class="search-btn">
+            <i class="fas fa-search"></i>
+        </button>
+    </div>
+
+    <!-- Main Gallery Content -->
+    <section id="picks" class="top-picks">
+        <div class="container">
+            <h2>Popular Movies</h2>
+            <div class="picks-grid" id="movies-container">
+                <!-- Movie cards will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <div class="pagination-controls">
+        <button id="prev-page" disabled>Previous</button>
+        <span id="page-number">1</span>
+        <button id="next-page">Next</button>
+    </div>
+
+    <!-- Footer (Consistent with landing page) -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2023 Movie Poster Showcase. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/share/19Rfhn1L7D/"><i class="fab fa-facebook"></i></a>
+                <a href="https://wa.me/qr/HUGLS22NBYNXK1"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://www.instagram.com/hussain_ijaz_?igsh=MWQ0cnF2eG85MG5zNA=="><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

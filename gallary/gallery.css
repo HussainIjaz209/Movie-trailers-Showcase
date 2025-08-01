@@ -1,0 +1,200 @@
+/* Gallery Page Specific Styles */
+.gallery-header {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(179, 67, 67, 0.7));
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 100px 0 60px;
+    text-align: center;
+    margin-top: 60px;
+    /* Account for fixed navbar */
+}
+
+.gallery-header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+}
+
+.gallery-header p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.filter-options {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.filter-btn {
+    padding: 8px 20px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.filter-btn.active {
+    background: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+/* Poster Grid Layout */
+.poster-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 40px 0;
+}
+
+.poster-card {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    position: relative;
+}
+
+.poster-card:hover {
+    transform: translateY(-10px);
+}
+
+.poster-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.poster-image img {
+    height: 330px;
+    width: 100%;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.poster-card:hover .poster-image img {
+    transform: scale(1.05);
+}
+
+.poster-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+    padding: 20px;
+    color: #fff;
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+}
+
+.poster-card:hover .poster-overlay {
+    transform: translateY(0);
+}
+
+.poster-overlay h3 {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.poster-overlay p {
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    opacity: 0.8;
+}
+
+.pagination-controls {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+    gap: 20px;
+    align-items: center;
+}
+
+.pagination-controls button {
+    padding: 8px 16px;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.pagination-controls button:disabled {
+    background: var(--secondary-color);
+    cursor: not-allowed;
+}
+
+/* Search Bar Styles */
+.search-container {
+    display: flex;
+    max-width: 500px;
+    margin: 20px auto;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    background: white;
+}
+
+.search-input {
+    flex: 1;
+    padding: 12px 20px;
+    border: none;
+    font-size: 1rem;
+    outline: none;
+}
+
+.search-btn {
+    padding: 0 20px;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.search-btn:hover {
+    background: #b2070f;
+}
+
+.no-results {
+    text-align: center;
+    padding: 40px;
+    font-size: 1.2rem;
+    color: var(--secondary-color);
+}
+
+.no-results {
+    text-align: center;
+    padding: 40px;
+    font-size: 1.2rem;
+    color: var(--secondary-color);
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+    .poster-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 15px;
+    }
+
+    .gallery-header h1 {
+        font-size: 2rem;
+    }
+
+    .gallery-header p {
+        font-size: 1rem;
+    }
+
+    .search-container {
+        margin: 20px 15px;
+    }
+}

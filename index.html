@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie trailers Showcase | Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="./public/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">MovieShowcase</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#picks">Top Picks</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="/gallary/gallary.html">Gallery</a></li>
+                <li><a href="./about/about.html">About</a></li>
+                <li><a href="/contact/contact.html">Contact</a></li>
+            </ul>
+            <button class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="video-background">
+            <video autoplay muted loop playsinline>
+                <source src="./public/videoplayback (1).mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+            </video>
+            <div class="video-background content">
+                <h1>Welcome to Our Movie Trailers Showcase</h1>
+                <p>Discover stunning movie trailers from classic to contemporary cinema</p>
+                <a href="#picks" class="btn">Explore Top Picks</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Picks Section -->
+    <section id="picks" class="top-picks">
+        <div class="container">
+            <h2>Popular Movies</h2>
+            <div class="picks-grid" id="movies-container">
+                <!-- Movie cards will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team">
+        <div class="container">
+            <h2>Meet Our Team</h2>
+            <p>6 passionate movie enthusiasts bringing you the best trailers collection</p>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-img" style="background-image: url(./public/Team/Hussain.jpg);"></div>
+                    <h3>Team Leader</h3>
+                    <h3>Hussain Ijaz</h3>
+                    <p>Landing Page Design</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-img" style="background-image: url(./public/Team/asad.jpg);"></div>
+                    <h3>Syed Asad Iqbal</h3>
+                    <p>Gallery Page</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-img" style="background-image: url(./public/Team/shahid\ ali.jpg);"></div>
+                    <h3>Shahid Khan</h3>
+                    <p>Gallery Page</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-img" style="background-image: url(./public/Team/mujeeb.jpg);"></div>
+                    <h3>Mujeeb Ali</h3>
+                    <p>Contact Page</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-img" style="background-image: url(./public/Team/harry.jpg);"></div>
+                    <h3>Ahmad Haris Khan</h3>
+                    <p>Contact Page</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-img" style="background-image: url(./public/Team/zahoor.jpg);"></div>
+                    <h3>Zahoor Ahmad</h3>
+                    <p>About page</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Movie Poster Showcase. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/share/19Rfhn1L7D/"><i class="fab fa-facebook"></i></a>
+                <a href="https://wa.me/qr/HUGLS22NBYNXK1"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://www.instagram.com/hussain_ijaz_?igsh=MWQ0cnF2eG85MG5zNA=="><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
